@@ -1,0 +1,13 @@
+#--------------------
+#---loop => while Training0--
+# while condition_is_True---
+#-- code will Run Until Condition Become False--
+#---------------------------------------
+
+myf = ['kenza','menad','ameziane','djodjo','ilyane','dido','lili']
+a = 0
+while a < len(myf):
+    print(f'#{str(a+1).zfill(3)} {myf[a]}')
+    a +=1     
+else:
+    ('All Friends Printed To Screen')
